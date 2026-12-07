@@ -44,9 +44,9 @@ RiskLevel: Categorical risk label (low risk, mid risk, high risk)
 
 | RiskLevel | Proportion | Count |
 |-----------|------------|-------|
-| High      | 40%        | 406   |
-| Mid       | 35%        | 355   |
-| Low       | 25%        | 253   |
+| High      | 27%        | 272   |
+| Mid       | 33%        | 336   |
+| Low       | 40%        | 406   |
 
 ## Key Observations
 Central tendencies place most vitals within expected ranges, with clinically relevant upper tails for SystolicBP and BS.
